@@ -1,0 +1,29 @@
+{
+  "appId": "com.deciball.desktop",
+  "productName": "Deciball",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "index.js",
+    "preload.js",
+    "discord-embedded-sdk.js",
+    "assets/**/*"
+  ],
+  "win": {
+    "target": "nsis",
+    "icon": "https://hostelsnearme-cloud-storage.s3.ap-south-1.amazonaws.com/Screenshot+2025-07-21+063531.png"
+  },
+  "mac": {
+    "target": "dmg",
+    "icon": "https://hostelsnearme-cloud-storage.s3.ap-south-1.amazonaws.com/Screenshot+2025-07-21+063531.png"
+  },
+  "linux": {
+    "target": "AppImage",
+    "icon": "https://hostelsnearme-cloud-storage.s3.ap-south-1.amazonaws.com/Screenshot+2025-07-21+063531.png"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  }
+}
